@@ -1,0 +1,7 @@
+google-adk==2.16.1
+litellm==1.113.5
+python-dotenv
+pydantic>=2
+bandit==1.9.4
+ruff==0.17.7
+pytest
